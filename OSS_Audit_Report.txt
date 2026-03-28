@@ -1,0 +1,72 @@
+==================================================================
+                  OSS / LINUX AUDIT REPORT
+                  Generated on: Wed Mar 25 21:28:36 UTC 2026
+==================================================================
+
+─────────────────────────────
+SCRIPT 1 : System Identity
+─────────────────────────────
+==================================================
+          SYSTEM IDENTITY REPORT - SCRIPT 1
+==================================================
+Hostname     : NEELAM
+Distribution : Ubuntu 24.04.4 LTS
+Kernel       : 6.6.87.2-microsoft-standard-WSL2
+Uptime       : up 1 hour, 28 minutes
+User         : neelam_chauhan
+==================================================
+Generated on: Wed Mar 25 21:20:51 UTC 2026
+
+─────────────────────────────
+SCRIPT 2 : User Accounts
+─────────────────────────────
+==================================================
+          USER ACCOUNTS - SCRIPT 2
+==================================================
+Total users     : 28
+Root users      : root
+Logged in users :
+neelam_chauhan pts/1        2026-03-25 19:53
+==================================================
+Generated on: Wed Mar 25 21:20:51 UTC 2026
+
+─────────────────────────────
+SCRIPT 3 : Packages & Services
+─────────────────────────────
+==================================================
+       PACKAGES & SERVICES - SCRIPT 3
+==================================================
+Packages : 660
+Running services:
+  UNIT                        LOAD   ACTIVE SUB     DESCRIPTION
+  apache-htcacheclean.service loaded active running Disk Cache Cleaning Daemon for Apache HTTP Server
+  apache2.service             loaded active running The Apache HTTP Server
+  console-getty.service       loaded active running Console Getty
+  cron.service                loaded active running Regular background program processing daemon
+  dbus.service                loaded active running D-Bus System Message Bus
+  getty@tty1.service          loaded active running Getty on tty1
+  polkit.service              loaded active running Authorization Manager
+  rsyslog.service             loaded active running System Logging Service
+  systemd-journald.service    loaded active running Journal Service
+==================================================
+Generated on: Wed Mar 25 21:20:51 UTC 2026
+
+─────────────────────────────
+SCRIPT 4 : Security Check
+─────────────────────────────
+==================================================
+          SECURITY CHECK - SCRIPT 4
+==================================================
+Open Ports:
+tcp   LISTEN 0      4096       127.0.0.54:53        0.0.0.0:*          
+tcp   LISTEN 0      4096    127.0.0.53%lo:53        0.0.0.0:*          
+tcp   LISTEN 0      1000   10.255.255.254:53        0.0.0.0:*          
+tcp   LISTEN 0      511                 *:80              *:*          
+
+SSH Status:
+==================================================
+Generated on: Wed Mar 25 21:20:51 UTC 2026
+
+==================================================================
+                  END OF AUDIT REPORT
+==================================================================

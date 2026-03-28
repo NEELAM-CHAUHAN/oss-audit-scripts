@@ -1,0 +1,19 @@
+==================================================
+          OPEN SOURCE MANIFESTO
+          Generated on: 26 March 2026
+==================================================
+
+I, Neelam Chauhan, believe that collabration is the heart of Open Source.
+
+Every day I use Git, which shows the true power of freedom in software.
+
+If I could build and freely share one thing with the world, 
+it would be fully collabration and intractive.
+
+Open Source is not just about free software — it is a movement 
+that turns users into creators and promotes collaboration.
+
+"Free as in freedom, not just free as in beer."
+
+==============================================================
+This manifesto was generated as part of my OSS Audit on Git.
